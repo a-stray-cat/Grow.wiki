@@ -1,0 +1,1 @@
+https://github.com/a-stray-cat/MagiskOnWSA/suites/5266536583/artifacts/162627744
